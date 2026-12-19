@@ -1,0 +1,63 @@
+[build-system]
+requires = ["setuptools>=77.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bac-analysis-toolkit"
+version = "0.1.0"
+description = "Balanced Accuracy Curve (BAC): model-agnostic evaluation of classifier robustness to training class imbalance, for binary and multiclass tasks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE.txt"]
+authors = [
+  { name = "Marcin Młyński" },
+  { name = "Piotr Artiemjew" },
+]
+keywords = [
+  "machine-learning",
+  "classification",
+  "balanced-accuracy",
+  "class-imbalance",
+  "model-evaluation",
+  "scikit-learn",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = [
+  "numpy>=2.0",  # numpy.trapezoid
+  "pandas>=2.0",
+  "matplotlib>=3.7",
+  "scikit-learn>=1.3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/MMlyn920/balanced-accuracy-curve"
+Repository = "https://github.com/MMlyn920/balanced-accuracy-curve"
+Issues = "https://github.com/MMlyn920/balanced-accuracy-curve/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["bac_analysis*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

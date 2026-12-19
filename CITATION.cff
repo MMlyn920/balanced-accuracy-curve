@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "balanced-accuracy-curve: Balanced Accuracy Curve (BAC) analysis library"
+type: software
+authors:
+  - family-names: "Młyński"
+    given-names: "Marcin"
+  - family-names: "Artiemjew"
+    given-names: "Piotr"
+version: "0.1.0"
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/MMlyn920/balanced-accuracy-curve"
+keywords:
+  - machine learning
+  - classifier evaluation
+  - balanced accuracy
+  - class imbalance
+references:
+  - type: conference-paper
+    title: "About Classifiers Quality Assessment: Balanced Accuracy Curve (BAC) as an alternative for ROC and PR Curve"
+    authors:
+      - family-names: "Weiss"
+        given-names: "Aleksandra"
+      - family-names: "Młyński"
+        given-names: "Marcin"
+      - family-names: "Artiemjew"
+        given-names: "Piotr"
+    collection-title: "Proceedings of the 17th Conference on Computer Science and Intelligence Systems"
+    volume: 30
+    start: 149
+    end: 156
+    year: 2022
+    doi: "10.15439/2022F262"
+  - type: article
+    title: "On the evaluation of classification quality - the robustness of the AUC of Balance Accuracy Curve (BAC) to anomalies in the classification process"
+    authors:
+      - family-names: "Weiss"
+        given-names: "Aleksandra"
+      - family-names: "Młyński"
+        given-names: "Marcin"
+      - family-names: "Artiemjew"
+        given-names: "Piotr"
+    journal: "Procedia Computer Science"
+    volume: 246
+    start: 121
+    end: 127
+    year: 2024
+    doi: "10.1016/j.procs.2024.09.234"
